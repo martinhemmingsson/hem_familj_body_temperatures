@@ -1,3 +1,5 @@
+library(shiny)
+
 ui <- fluidPage(
   # ======== Modules ========
   # exampleModuleUI is defined in R/example-module.R
